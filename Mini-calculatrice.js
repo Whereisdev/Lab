@@ -27,3 +27,18 @@ console.log(calculate(10, "/", 5)); // 2
 console.log(calculate(10, "%", 5)); // Erreur
 console.log(calculate(10, "/", 0));
 console.log(calculate("10", "+", 5));
+
+
+// Modulo
+
+function identifyOffer(index) {
+    if (index % 2 === 0) {
+        return "Offre A";
+    }
+    return "Offre B"
+}
+
+console.log(identifyOffer(0)); // Offre A
+console.log(identifyOffer(1)); // Offre B
+console.log(identifyOffer(2)); // Offre A
+console.log(identifyOffer(3)); // Offre B
