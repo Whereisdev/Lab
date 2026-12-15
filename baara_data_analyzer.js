@@ -48,4 +48,27 @@ function analyzeOffers(offers) {
     } return "Nombre total d'offres : " + count;
 };
 
-console.log(analyzeOffers(offers));
+function countTechOffers(offers) {
+    let count = 0;
+    for (let tech of offers) {
+        if (tech.category === "Informatique") {
+            count++;
+        }
+    }
+
+    return "Nombre d'offres informatiques : " + count;
+};
+
+function calculateAverageSalary(offers) {
+    if (offers.length === 0) {
+        return "Pas d'offres";
+    }
+    let totalSalary = 0;
+    for (const offer of offers) {
+        totalSalary += offer.salary;
+    }
+    return "Salaire moyen : " + totalSalary / offers.length;
+
+};
+
+console.log(calculateAverageSalary(offers));
