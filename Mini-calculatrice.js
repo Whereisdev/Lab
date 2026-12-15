@@ -1,5 +1,7 @@
 function calculate(a, operator, b) {
-    if (Number.isFinite(a) && Number.isFinite(b)) {
+    if (!Number.isFinite(a) || !Number.isFinite(b)) {
+        return "Non valide";
+    } else {
         switch (operator) {
             case "+":
                 return a + b;
@@ -10,14 +12,11 @@ function calculate(a, operator, b) {
             case "/":
                 if (b === 0) {
                     return "Operation Impossible";
-                } else {
-                    return a / b;
                 }
+                return a / b;
             default:
                 return "Erreur: Operateur inconnu";
         }
-    } else {
-        return "Non valide";
     }
 
 }
